@@ -1,8 +1,8 @@
 {
   "name": "io.github.ksp1retooled.native",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "Retooled Native",
-  "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows, Linux and macOS, x86_64.",
+  "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows and Linux on x86_64, and macOS on x86_64 and arm64.",
   "unity": "6000.7",
   "dependencies": {}
 }

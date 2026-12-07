@@ -85,7 +85,7 @@ jobs:
           - os: ubuntu-22.04
             file: RetooledNative.so
             python: python3
-          # The arm64 runner builds x86_64 for macOS 12, which CMakeLists.txt sets.
+          # The runner builds one universal binary, x86_64 and arm64, for macOS 12, as CMakeLists.txt sets.
           - os: macos-15
             file: RetooledNative.dylib
             python: python3
