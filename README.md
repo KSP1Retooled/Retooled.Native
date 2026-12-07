@@ -1,7 +1,7 @@
 # Retooled Native
 
 Small native helpers for things that Unity's C# API doesn't expose. The package carries one native plugin,
-`RetooledNative`, for Windows, Linux and macOS, all x86_64.
+`RetooledNative`, for Windows and Linux on x86_64, and for macOS as one universal binary for x86_64 and arm64.
 
 ## Helpers
 
@@ -38,7 +38,8 @@ The answer is also null before Unity has created its graphics device, which it h
 
 The `Native plug-in` workflow (`.github/workflows/native.yml`) runs whenever a push changes the plugin's source. It
 builds the plugin on Windows, Linux and macOS, checks that each build links only to libraries that Unity's player also
-links to, and commits the three binaries to `Plugins/x86_64` on the branch that changed.
+links to, and commits the three binaries to `Plugins/x86_64` on the branch that changed. The macOS one is universal despite
+the folder's name, and the check fails if it lacks either architecture.
 
 To build the Windows plugin locally, run `Native~/build.ps1`. It needs CMake, Ninja, LLVM's clang-cl, the Windows SDK,
 Python and the Unity editor that `Native~/unity-links.json` names. Pass `-PluginApi <editor>/Editor/Data/PluginAPI` to
